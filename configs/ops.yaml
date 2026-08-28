@@ -1,0 +1,16 @@
+# 算子登记表：每个进入本仓库的算子都应在这里登记
+soc:
+  default: "Ascend910B3"
+  arch: "ai_core-ascend910b"
+
+ops:
+  - name: AddCustom
+    status: template
+    dtypes: [float16, float32, int32]
+    formats: [ND]
+    source_dir: src/ascendc/add_custom
+    binding: python/ascend_op_kit/ops/add_custom.py
+    benchmark_target_us: null
+    docs:
+      design: docs/designs/add_custom.md
+

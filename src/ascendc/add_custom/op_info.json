@@ -1,0 +1,38 @@
+{
+  "op": "AddCustom",
+  "input_desc": [
+    {
+      "name": "x",
+      "param_type": "required",
+      "format": ["ND"],
+      "type": ["float16"]
+    },
+    {
+      "name": "y",
+      "param_type": "required",
+      "format": ["ND"],
+      "type": ["float16"]
+    }
+  ],
+  "output_desc": [
+    {
+      "name": "z",
+      "param_type": "required",
+      "format": ["ND"],
+      "type": ["float16"]
+    }
+  ],
+  "op_file": "add_custom",
+  "op_type": "AddCustom",
+  "impl_type": "AscendC",
+  "impl_path": "op_impl/ai_core/tbe/custom",
+  "async_flag": false,
+  "binfile": "add_custom",
+  "compute_cost": 10,
+  "kernel_name": "add_custom",
+  "tiling": {
+    "schema": "v2",
+    "auto": false
+  }
+}
+

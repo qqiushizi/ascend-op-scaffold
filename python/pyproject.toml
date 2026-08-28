@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64", "pybind11>=2.11"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ascend-op-kit"
+version = "0.1.0"
+description = "Ascend operator development starter kit"
+requires-python = ">=3.8"
+# torch / torch_npu 建议从 CANN 配套环境安装，不在这里硬锁版本
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pybind11>=2.11"]
+
+[tool.setuptools]
+packages = ["ascend_op_kit", "ascend_op_kit.launch", "ascend_op_kit.ops"]
+
+[tool.pytest.ini_options]
+testpaths = ["../tests"]
+

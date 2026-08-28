@@ -1,0 +1,30 @@
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build outputs
+build/
+dist/
+*.o
+*.a
+*.so
+*.d
+*.log
+
+# Generated operator skeletons
+ascendc_generated/
+
+# Benchmark results
+benchmarks/results/*.csv
+!benchmarks/results/.gitkeep
+
