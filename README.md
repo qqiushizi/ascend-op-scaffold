@@ -2,6 +2,8 @@
 
 面向 Ascend CANN 的算子开发开局模板，覆盖从算子工程搭建、torch / vllm_ascend 接入、设计、实现、测试、性能基线、优化、图模式、模型接入到整网测试的完整研发闭环。
 
+GitHub 仓库：[https://github.com/qqiushizi/ascend-op-scaffold](https://github.com/qqiushizi/ascend-op-scaffold)
+
 详细使用方式见 [使用说明.md](使用说明.md)。
 
 ## 研发流程总览
